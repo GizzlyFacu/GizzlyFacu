@@ -20,7 +20,7 @@ My studio: [Demesh](http://demesh.cc)
   
 <h1>
   
-  **Featured Projects**
+  **Featured Projects(2026)**
   
 </h1>
 
