@@ -36,13 +36,12 @@ My studio: [Demesh](http://demesh.cc)
 
 </div>
 
-
 <div align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXl2cXdnbWMxaG1wMXljYXJodHV1ZHdtZTE2ZDNwYmh6N3RrYXJ3MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/V4NSR1NG2p0KeJJyr5/giphy.gif" style="height: 100px; width: auto;" />
+  <img src="https://raw.githubusercontent.com/BrutPitt/virtualGizmo3D/master/screenshots/oglGizmo.gif" style="height: 100px; width: auto;" />
 <a href="https://youtu.be/hSMHtM4iM8I?si=dj8lQ5UeQI8fBkcf">
- <img src="https://private-user-images.githubusercontent.com/118698220/578624896-1975bfb4-ecea-431b-a346-564aa8df685d.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYzMzM2MTEsIm5iZiI6MTc5NjMzMzMxMSwicGF0aCI6Ii8xMTg2OTgyMjAvNTc4NjI0ODk2LTE5NzViZmI0LWVjZWEtNDMxYi1hMzQ2LTU2NGFhOGRmNjg1ZC5naWY_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjAzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIwM1QyMTI4MzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yNzJjMzY3ZDU5NTZjNjgyZTA1YzFmNTg1MjkwZjRjNTE4MDYzNjc5YzZlMTFhNzZlMjMyNzMzZmQ0MzE4MjVlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZnaWYifQ.K9pZp7nlaNPWP3UJzQFgTrPtve2eUUvnDCtlf7NSDtg" style="height: 200px; width: auto;" />
+ <img src="https://raw.githubusercontent.com/GizzlyFacu/RemoteArm/refs/heads/main/docs/assets/client3DExample.gif" style="height: 200px; width: auto;" />
 </a>
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXl2cXdnbWMxaG1wMXljYXJodHV1ZHdtZTE2ZDNwYmh6N3RrYXJ3MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/V4NSR1NG2p0KeJJyr5/giphy.gif" style="height: 100px; width: auto;" />
+  <img src="https://raw.githubusercontent.com/BrutPitt/virtualGizmo3D/master/screenshots/oglGizmo.gif" style="height: 100px; width: auto;" />
 </div>
 
 <hr>
