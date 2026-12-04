@@ -38,7 +38,7 @@ My studio: [Demesh](http://demesh.cc)
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/BrutPitt/virtualGizmo3D/master/screenshots/oglGizmo.gif" style="height: 100px; width: auto;" />
-<a href="https://youtu.be/hSMHtM4iM8I?si=dj8lQ5UeQI8fBkcf">
+<a href="https://github.com/GizzlyFacu/RemoteArm">
  <img src="https://private-user-images.githubusercontent.com/118698220/578624896-1975bfb4-ecea-431b-a346-564aa8df685d.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYzNTUyNjIsIm5iZiI6MTc5NjM1NDk2MiwicGF0aCI6Ii8xMTg2OTgyMjAvNTc4NjI0ODk2LTE5NzViZmI0LWVjZWEtNDMxYi1hMzQ2LTU2NGFhOGRmNjg1ZC5naWY_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjA0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIwNFQwMzI5MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mMTliZmU5MjBkYzlkYmM3ZmM5NjE5NDUyOGExZDc4N2M4YzhlOTZhOTg5Y2E1OGNiYWQ3ZTc5OTNhYjQzZWEwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZnaWYifQ.O6olLQlQD1Ykuk58xOv9uKwJN-1eZQaCCRh_iP4XtKk" style="height: 200px; width: auto;" />
 </a>
   <img src="https://raw.githubusercontent.com/BrutPitt/virtualGizmo3D/master/screenshots/oglGizmo.gif" style="height: 100px; width: auto;" />
@@ -58,7 +58,7 @@ My studio: [Demesh](http://demesh.cc)
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/BrutPitt/virtualGizmo3D/master/screenshots/oglGizmo.gif" style="height: 100px; width: auto;" />
-<a href="https://youtu.be/hSMHtM4iM8I?si=dj8lQ5UeQI8fBkcf">
+<a href="https://demesh.cc/">
  <img src="https://demesh.cc/assets/software-screenshot-BdU4-Mix.png" style="height: 200px; width: auto;" />
 </a>
   <img src="https://raw.githubusercontent.com/BrutPitt/virtualGizmo3D/master/screenshots/oglGizmo.gif" style="height: 100px; width: auto;" />
