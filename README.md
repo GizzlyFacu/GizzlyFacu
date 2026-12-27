@@ -38,7 +38,7 @@ My studio: [Demesh](http://demesh.cc)
 
 <div align="center">
 <a href="https://github.com/GizzlyFacu/RemoteArm">
- <img src="https://media.licdn.com/dms/image/v2/D4D22AQHAcGTvoon-ig/feedshare-image-high-res/B4DZ2Wn2FFJoAU-/0/1776348523076?e=1798070400&v=beta&t=gCk21OsvsvHzRNxggdgL9z7goLr5LF6Q6MpJixb3n38" style="height: 200px; width: auto;" />
+ <img src="https://github.com/GizzlyFacu/RemoteArm/blob/main/robotarm.gif?raw=true" style="height: 200px; width: auto;" />
 </a>
 </div>
 
